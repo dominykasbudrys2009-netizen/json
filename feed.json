@@ -1,0 +1,106 @@
+{
+  "title": "Dominykas",
+  "props": {
+    "psx_bios": [
+      "https://www.dropbox.com/scl/fi/dmwpyksx6aefnbu7g4sxg/ps1_rom.bin?rlkey=gz4dn3f8iohg4pq15xjilb989&st=ow178no8&dl=0"
+    ]
+  },
+  "categories": [
+    {
+      "title": "N64",
+      "items": [
+        {
+          "title": "1080 Snowboarding",
+          "longTitle": "1080 Snowboarding (Europe) (En,Ja,Fr,De)",
+          "type": "n64",
+          "background": "https://raw.githubusercontent.com/webrcade-assets/webrcade-assets-n64-images/master/Named_Snaps/output/1080%20Snowboarding%20(Europe)%20(En%2CJa%2CFr%2CDe).png",
+          "thumbnail": "https://raw.githubusercontent.com/webrcade-assets/webrcade-assets-n64-images/master/Named_Titles/resized/1080%20Snowboarding%20(Europe)%20(En%2CJa%2CFr%2CDe).png",
+          "description": "You're taking a Tahoe 155 snowboard down a steep, bumpy incline at night and you're about to top off an Indy Nosebone with a 360 Air, and you haven't even left your living room!  You're Playing 1080 (Ten Eighty) Snowboarding, a game so intense you'll be brushing the snow off your goggles.  With five different boarders, eight different Lamar snowboards, more than 25 tricks, a Half-Pipe and six different courses, this is as close as you'll get to the real thing without hopping on the next ski life.\n\n* Six game modes and courses!\n* 2-Player simultaneous play!\n* Over 25 different tricks!\n* Compatible with Rumble Pak accessory.",
+          "backgroundPixelated": true,
+          "props": {
+            "rom": "https://dl.dropbox.com/scl/fi/xinuh5cm9s1g65ffvj0ct/1080-TenEighty-Snowboarding-Europe-En-Ja-Fr-De.zip?rlkey=meshsp0t0h12areo3c0gb4g3k&dl=1"
+          },
+          "added": 1771171997910
+        },
+        {
+          "title": "Beetle Adventure Racing!",
+          "longTitle": "Beetle Adventure Racing! (Europe) (En,Fr,De)",
+          "type": "n64",
+          "background": "https://raw.githubusercontent.com/webrcade-assets/webrcade-assets-n64-images/master/Named_Snaps/output/Beetle%20Adventure%20Racing!%20(Europe)%20(En%2CFr%2CDe).png",
+          "thumbnail": "https://raw.githubusercontent.com/webrcade-assets/webrcade-assets-n64-images/master/Named_Titles/resized/Beetle%20Adventure%20Racing!%20(Europe)%20(En%2CFr%2CDe).png",
+          "description": "Take control of a collection of the latest Volkswagen Beetle \"2.0\" models, from street type to off-road designs, and race across varying road types that will test your speed and endurance!\nFind shortcuts or use nitro boosts to finish first in order to move on to the next track. If the computer AI is to easy for you, battle against a friend in two player race mode or challenge up to 4 people in a special Battle Mode, with added abilities including weapons, from mines and rockets to magical elements, while collecting the flag and finding the exit!",
+          "backgroundPixelated": true,
+          "props": {
+            "rom": "https://dl.dropbox.com/scl/fi/1d5xwq3yyvh5608hemrhu/Beetle-Adventure-Racing-Europe-En-Fr-De.zip?rlkey=epqy36lvxshsthrakd2gw0oil&dl=1"
+          },
+          "added": 1771171997910
+        },
+        {
+          "title": "Mario Kart 64",
+          "longTitle": "Mario Kart 64 (Europe)",
+          "type": "n64",
+          "background": "https://raw.githubusercontent.com/webrcade-assets/webrcade-assets-n64-images/master/Named_Snaps/output/Mario%20Kart%2064%20(Europe).png",
+          "thumbnail": "https://raw.githubusercontent.com/webrcade-assets/webrcade-assets-n64-images/master/Named_Titles/resized/Mario%20Kart%2064%20(Europe).png",
+          "description": "Three Two One GO!  The signal light changes and you drop the pedal to the metal.  Take on up to three friends in the split-screen VS games, or race solo in the Mario GP.  Tell your friends to bring it on in the highly competitive Battle mode.  Advanced features allow you to race with your \"Ghost\".  The driving data from your best run appears as a transparent character on the screen.  No longer must you simply race against the clock -- you can actually race against yourself!\n\n* Save your hottest Ghost data to a portable N64 Controller Pak!\n* Collect multiple power-up items!\n* Twenty different courses -- 4 Cups with 4 courses each and 4 special Battle mode courses!\n* Everyone's favorite characters are back and gorgeously rendered, including two new additions, Donkey Kong and Wario!",
+          "backgroundPixelated": true,
+          "props": {
+            "rom": "https://dl.dropbox.com/scl/fi/a68zf7j4b8lja7iqo0187/Mario-Kart-64-Europe.zip?rlkey=adkcrc5fkibpjxim0swg72fr0&dl=1"
+          },
+          "added": 1771171997911
+        },
+        {
+          "title": "Mortal Kombat 4",
+          "longTitle": "Mortal Kombat 4 (Europe)",
+          "type": "n64",
+          "background": "https://raw.githubusercontent.com/webrcade-assets/webrcade-assets-n64-images/master/Named_Snaps/output/Mortal%20Kombat%204%20(Europe).png",
+          "thumbnail": "https://raw.githubusercontent.com/webrcade-assets/webrcade-assets-n64-images/master/Named_Titles/resized/Mortal%20Kombat%204%20(Europe).png",
+          "description": "Shao Kahn has been defeated at the hands of Earth's warriors, and now Shinnok has escaped to his confines in the Netherealm. The war has resumed once again. This time, the battle CAN be won by mortals!",
+          "backgroundPixelated": true,
+          "props": {
+            "rom": "https://dl.dropbox.com/scl/fi/zunen2szs4jyxwh39a9qj/Mortal-Kombat-4-Europe.zip?rlkey=erywbqwdyesl7wjmge10b3u5j&dl=1"
+          },
+          "added": 1771171997910
+        },
+        {
+          "title": "Super Smash Bros.",
+          "longTitle": "Super Smash Bros. (Europe) (En,Fr,De)",
+          "type": "n64",
+          "background": "https://raw.githubusercontent.com/webrcade-assets/webrcade-assets-n64-images/master/Named_Snaps/output/Super%20Smash%20Bros.%20(Europe)%20(En%2CFr%2CDe).png",
+          "thumbnail": "https://raw.githubusercontent.com/webrcade-assets/webrcade-assets-n64-images/master/Named_Titles/resized/Super%20Smash%20Bros.%20(Europe)%20(En%2CFr%2CDe).png",
+          "description": "Smash Bros players seek to knock opposing characters off the stage. In Super Smash Bros., characters have a damage total, represented by a percentage value, which rises as they take damage and can exceed 100%, but maxes out at 999%. As a character's percentage rises, the character can be knocked progressively farther by an opponent's attacks. To KO an opponent, the player must send that character flying off the edge of the stage, which is not an enclosed arena but rather an area with open boundaries, usually a set of suspended platforms.",
+          "backgroundPixelated": true,
+          "props": {
+            "rom": "https://dl.dropbox.com/scl/fi/snrt72wad4wqo0unrrk5h/Super-Smash-Bros.-Europe-En-Fr-De.zip?rlkey=gl0xwccy5va6pfjx7iihhnyp7&dl=1"
+          },
+          "added": 1771171997911
+        }
+      ],
+      "longTitle": "Nintendo 64",
+      "description": ""
+    },
+    {
+      "title": "PS1",
+      "longTitle": "PlayStation",
+      "items": [
+        {
+          "props": {
+            "discs": [
+              "https://www.dropbox.com/scl/fi/rln8eq88vjiisqtr5wy1k/Gran-Turismo-2-Europe-EnFrDeEsIt-Disc-1-Arcade-Mode.chd?rlkey=ctrk4dmrev7qd9ngass5sn9it&st=xncw3hgf&dl=0"
+            ],
+            "sbi": [],
+            "uid": "99caaa47-9e6d-4c38-b6b5-0df32b4263ba"
+          },
+          "type": "beetle-psx",
+          "title": "Gran Turismo 2",
+          "description": "Second game in the Gran Turismo series of racing games exclusively for the PlayStation. Features 20  tracks and over 400 vehicles! It features an arcade mode and a simulation mode, and also supports wild two player split screen racing!",
+          "thumbnail": "https://raw.githubusercontent.com/webrcade-assets/webrcade-assets-psx-images/master/Named_Titles/resized/Gran%20Turismo%202%20(Europe)%20(En%2CFr%2CDe%2CEs%2CIt)%20(Disc%201)%20(Arcade%20Mode).png",
+          "background": "https://raw.githubusercontent.com/webrcade-assets/webrcade-assets-psx-images/master/Named_Snaps/output/Gran%20Turismo%202%20(Europe)%20(En%2CFr%2CDe%2CEs%2CIt)%20(Disc%201)%20(Arcade%20Mode).png",
+          "backgroundPixelated": true,
+          "added": 1771173138176
+        }
+      ]
+    }
+  ],
+  "longTitle": "Dominykas",
+  "description": "2026-02-15"
+}
